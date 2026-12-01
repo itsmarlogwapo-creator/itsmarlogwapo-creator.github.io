@@ -5,7 +5,7 @@ Welcome to my personal portfolio.
 **Live Website:** https://itsmarlogwapo-creator.github.io/
 
 ## About Me
-I'm John Marlo Bercasio from Naga City, Bicol, Philippines. I'm an aspiring developer and creator focused on building clean, modern, and responsive websites.
+I'm John Marlo Bercasio from Legazpi City, Albay, Philippines. I'm an aspiring developer and creator focused on building clean, modern, and responsive websites.
 
 ## Features
 - Modern and responsive design
